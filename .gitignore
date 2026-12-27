@@ -1,0 +1,64 @@
+# Python environments, editors and local caches
+.venv/
+venv/
+.tmp/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Local model downloads, checkpoints and the upstream source snapshot
+/models/
+/detoxify-master/
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.bin
+*.h5
+*.pkl
+*.joblib
+
+# Credentials and machine-specific configuration
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+secrets.*
+credentials.*
+.streamlit/secrets.toml
+
+# Local submission, binaries and private classroom materials
+*.exe
+*.zip
+*.7z
+*.rar
+/build/
+/dist/
+/AGENTS.md
+/PROJECT_PLAN.md
+/Teacher_Pack/*
+!/Teacher_Pack/Architecture_and_Results.png
+!/Teacher_Pack/ANNOTATION_GUIDE.md
+!/Teacher_Pack/EVALUATION_REPORT.md
+!/Teacher_Pack/PREPROCESSING_REPORT.md
+!/Teacher_Pack/DATASET_REVIEW.md
+
+# Publish a single resolution of each portfolio screenshot.
+/results/screenshots/*
+!/results/screenshots/live-1366.png
+!/results/screenshots/evaluation-1366.png
+!/results/screenshots/architecture-1366.png
+!/results/screenshots/about-1366.png
+/results/smoke.jsonl

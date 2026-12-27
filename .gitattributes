@@ -1,0 +1,7 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.bat text eol=crlf
+*.png binary
+# Preserve the exact approved bytes across Windows and Unix checkouts.
+data/gaming_chat_test.csv -text
