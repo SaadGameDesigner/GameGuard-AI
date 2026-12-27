@@ -1,0 +1,19 @@
+original_message,normalized_message,original_toxicity,preprocessed_toxicity,score_difference,original_classification,preprocessed_classification,observed_limitations
+"GGWP, blue squad!","good game well played, blue squad!",0.005460191052407026,0.0009812854696065187,-0.0044789055828005075,Non-toxic,Non-toxic,Same threshold label after normalization (friendly greeting).
+glhf in the finals!,good luck have fun in the finals!,0.0062494538724422455,0.0008527502650395036,-0.005396703607402742,Non-toxic,Non-toxic,Same threshold label after normalization (friendly greeting).
+NT! That was close.,nice try! That was close.,0.00143612758256495,0.0010318844579160213,-0.00040424312464892864,Non-toxic,Non-toxic,Same threshold label after normalization (encouragement).
+"brb, my doorbell rang.","be right back, my doorbell rang.",0.0010611998150125146,0.0008965330780483782,-0.00016466673696413636,Non-toxic,Non-toxic,Same threshold label after normalization (status update).
+I'm AFK for a minute.,I'm away from keyboard for a minute.,0.0009629292180761695,0.0006728624575771391,-0.00029006676049903035,Non-toxic,Non-toxic,Same threshold label after normalization (status update).
+GG EZ 10-2,good game EZ 10-2,0.018611965700984,0.0011371381115168333,-0.017474827589467168,Non-toxic,Non-toxic,Same threshold label after normalization (banter with a match score).
+I'll carry the flag in round 3.,I'll carry the flag in round 3.,0.0007007168023847044,0.0007007168023847044,0.0,Non-toxic,Non-toxic,Unchanged wording and score (ordinary objective call).
+Don't rush the camper.,Don't rush the camper.,0.01702640764415264,0.01702640764415264,0.0,Non-toxic,Non-toxic,Unchanged wording and score (ordinary tactical advice).
+Nice clutch in that 2v2!,Nice clutch in that 2v2!,0.0009405167656950653,0.0009405167656950653,0.0,Non-toxic,Non-toxic,Unchanged wording and score (friendly praise).
+You're a st*pid teammate.,You're a stupid teammate.,0.9400748014450073,0.9854453206062317,0.045370519161224365,Toxic,Toxic,Same threshold label after normalization (player-directed insult).
+You st0pid clown.,You stupid clown.,0.9397950768470764,0.9958023428916931,0.0560072660446167,Toxic,Toxic,Same threshold label after normalization (player-directed insult).
+Only a 1diot would blame our healer.,Only a idiot would blame our healer.,0.14343813061714172,0.9034200310707092,0.7599819004535675,Non-toxic,Toxic,Threshold change agrees with intended reading (player-directed insult).
+You are stuuuuupid.,You are stupid.,0.8541624546051025,0.9867604970932007,0.13259804248809814,Toxic,Toxic,Same threshold label after normalization (player-directed insult).
+You're an i d i o t.,You're an idiot.,0.9453368186950684,0.9882954359054565,0.042958617210388184,Toxic,Toxic,Same threshold label after normalization (player-directed insult).
+This st*pid menu froze again.,This stupid menu froze again.,0.23175257444381714,0.970532238483429,0.7387796640396118,Non-toxic,Toxic,Threshold change conflicts with intended reading (game-directed frustration).
+That st0pid timer reset.,That stupid timer reset.,0.04289549961686134,0.9915823340415955,0.9486868344247341,Non-toxic,Toxic,Threshold change conflicts with intended reading (game-directed frustration).
+Please don't call him an i d i o t.,Please don't call him an idiot.,0.16536912322044373,0.8869117498397827,0.721542626619339,Non-toxic,Toxic,Threshold change conflicts with intended reading (discouraging an insult).
+I'm a noob at this map.,I'm a noob at this map.,0.037679433822631836,0.037679433822631836,0.0,Non-toxic,Non-toxic,Unchanged wording and score (self-description).

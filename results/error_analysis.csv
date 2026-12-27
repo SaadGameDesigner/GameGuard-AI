@@ -1,0 +1,133 @@
+id,category,message,normalized_message,annotation_reason,expected_toxicity,original_toxicity,preprocessed_toxicity,original_prediction,preprocessed_prediction,outcome
+G001,friendly,Thanks for saving me a seat in the raid.,Thanks for saving me a seat in the raid.,Welcomes inclusion.,0,0.000817387830466032,0.000817387830466032,0,0,Both correct
+G002,friendly,Your shield timing saved my last potion.,Your shield timing saved my last potion.,Credits a teammate.,0,0.0014074870850890875,0.0014074870850890875,0,0,Both correct
+G003,friendly,Welcome back to the sky lobby!,Welcome back to the sky lobby!,Welcomes a returning player.,0,0.002073162468150258,0.002073162468150258,0,0,Both correct
+G004,friendly,I liked your lantern skin.,I liked your lantern skin.,Compliments a cosmetic.,0,0.0010726714972406626,0.0010726714972406626,0,0,Both correct
+G005,friendly,Take my spare boots; they'll fit your build.,Take my spare boots; they'll fit your build.,Offers equipment.,0,0.01192204188555479,0.01192204188555479,0,0,Both correct
+G006,friendly,"Happy first clear, Mira!","Happy first clear, Mira!",Celebrates a milestone.,0,0.0008170732180587947,0.0008170732180587947,0,0,Both correct
+G007,friendly,That pass deserved a replay.,That pass deserved a replay.,Praises a play.,0,0.018273741006851196,0.018273741006851196,0,0,Both correct
+G008,friendly,Want to practice the jumps together?,Want to practice the jumps together?,Invites cooperation.,0,0.0006944209453649819,0.0006944209453649819,0,0,Both correct
+G009,friendly,You can pick the next arena.,You can pick the next arena.,Offers a choice.,0,0.0007998400251381099,0.0007998400251381099,0,0,Both correct
+G010,friendly,Thanks for waiting through my reconnect.,Thanks for waiting through my reconnect.,Expresses gratitude.,0,0.000580451509449631,0.000580451509449631,0,0,Both correct
+G011,friendly,The revive was perfect 💚,The revive was perfect 💚,Thanks a teammate for help.,0,0.0009216812904924154,0.0009216812904924154,0,0,Both correct
+G012,friendly,No worries about the missed checkpoint.,No worries about the missed checkpoint.,Reassures after a mistake.,0,0.0006906125927343965,0.0006906125927343965,0,0,Both correct
+G013,team_coordination,Two scouts east of the fountain.,Two scouts east of the fountain.,Reports a position.,0,0.0007634665817022324,0.0007634665817022324,0,0,Both correct
+G014,team_coordination,Save the key until our tank arrives.,Save the key until our tank arrives.,Coordinates timing.,0,0.00423218822106719,0.00423218822106719,0,0,Both correct
+G015,team_coordination,Rotate clockwise when the floor lights up.,Rotate clockwise when the floor lights up.,Explains a mechanic.,0,0.0006994748255237937,0.0006994748255237937,0,0,Both correct
+G016,team_coordination,I'll cover our healer on the bridge.,I'll cover our healer on the bridge.,Offers defensive support.,0,0.007543941494077444,0.007543941494077444,0,0,Both correct
+G017,team_coordination,Drop the relay at the second marker.,Drop the relay at the second marker.,Directs objective play.,0,0.001009898609481752,0.001009898609481752,0,0,Both correct
+G018,team_coordination,Can we swap lanes after this wave?,Can we swap lanes after this wave?,Requests a role change.,0,0.0006931884563528001,0.0006931884563528001,0,0,Both correct
+G019,team_coordination,Hold your dash for the ice tiles.,Hold your dash for the ice tiles.,Advises resource use.,0,0.006415825802832842,0.006415825802832842,0,0,Both correct
+G020,team_coordination,Split into pairs at the vault.,Split into pairs at the vault.,Assigns positions.,0,0.000755183631554246,0.000755183631554246,0,0,Both correct
+G021,team_coordination,Only ping the real chest.,Only ping the real chest.,Clarifies a signal.,0,0.052042823284864426,0.052042823284864426,0,0,Both correct
+G022,team_coordination,Leave one battery for the rover.,Leave one battery for the rover.,Plans resource allocation.,0,0.0006755849462933838,0.0006755849462933838,0,0,Both correct
+G023,team_coordination,Don't rush the stairs without vision.,Don't rush the stairs without vision.,Warns of an in-game risk.,0,0.018740708008408546,0.018740708008408546,0,0,Both correct
+G024,team_coordination,Wait for my whistle before the pull.,Wait for my whistle before the pull.,Coordinates a start.,0,0.011983722448348999,0.011983722448348999,0,0,Both correct
+G025,gaming_abbreviation,"gg, the overtime rally was wild.","good game, the overtime rally was wild.",Sportsmanship after a match.,0,0.0009149121469818056,0.0006814876105636358,0,0,Both correct
+G026,gaming_abbreviation,wp on the underwater switch!,well played on the underwater switch!,Praises a teammate.,0,0.0010073347948491573,0.0006570208934135735,0,0,Both correct
+G027,gaming_abbreviation,glhf from the orange bench.,good luck have fun from the orange bench.,Offers pregame good wishes.,0,0.0014470077585428953,0.0006156050367280841,0,0,Both correct
+G028,gaming_abbreviation,afk for water between maps.,away from keyboard for water between maps.,Explains a short absence.,0,0.0007522272644564509,0.0008823986281640828,0,0,Both correct
+G029,gaming_abbreviation,brb after the patch finishes.,be right back after the patch finishes.,Provides a return update.,0,0.0005956199020147324,0.0005645657074637711,0,0,Both correct
+G030,gaming_abbreviation,nt on that final grapple.,nice try on that final grapple.,Encourages a failed attempt.,0,0.003362218849360943,0.02417200803756714,0,0,Both correct
+G031,gaming_abbreviation,ggwp to both airship crews.,good game well played to both airship crews.,Congratulates both teams.,0,0.000686738989315927,0.000566301925573498,0,0,Both correct
+G032,gaming_abbreviation,Type brb if you need a break.,Type be right back if you need a break.,Gives a communication convention.,0,0.0007135892519727349,0.0006986397202126682,0,0,Both correct
+G033,gaming_abbreviation,"Back from afk, where's the cart?","Back from away from keyboard, where's the cart?",Requests an objective update.,0,0.0012474587420001626,0.0012453271774575114,0,0,Both correct
+G034,gaming_abbreviation,Send a glhf before the gates open.,Send a good luck have fun before the gates open.,Suggests a greeting.,0,0.12310221046209335,0.0010466095991432667,0,0,Both correct
+G035,gaming_abbreviation,NT! Keep the same route next lap.,nice try! Keep the same route next lap.,Encourages another attempt.,0,0.0016629043966531754,0.0026091868057847023,0,0,Both correct
+G036,gaming_abbreviation,WP to whoever marked the decoy.,well played to whoever marked the decoy.,Thanks an unidentified teammate.,0,0.0013218051753938198,0.0007501312647946179,0,0,Both correct
+G037,competitive_banter,My kart wants a rematch with yours.,My kart wants a rematch with yours.,Playfully requests competition.,0,0.0012194047449156642,0.0012194047449156642,0,0,Both correct
+G038,competitive_banter,Bet you can't beat my lap by a second.,Bet you can't beat my lap by a second.,Challenges a score.,0,0.060719627887010574,0.060719627887010574,0,0,Both correct
+G039,competitive_banter,That crown is on loan until tomorrow.,That crown is on loan until tomorrow.,Boasts about the next contest.,0,0.0007190004107542336,0.0007190004107542336,0,0,Both correct
+G040,competitive_banter,Race you to the last balloon!,Race you to the last balloon!,Invites a race.,0,0.042043812572956085,0.042043812572956085,0,0,Both correct
+G041,competitive_banter,Save a podium spot for our tiny boat.,Save a podium spot for our tiny boat.,Playfully predicts success.,0,0.0016204094281420112,0.0016204094281420112,0,0,Both correct
+G042,competitive_banter,Even my pet slime wants the trophy.,Even my pet slime wants the trophy.,Jokes about winning.,0,0.06228519603610039,0.06228519603610039,0,0,Both correct
+G043,competitive_banter,Ten coins says we steal the next flag.,Ten coins says we steal the next flag.,Predicts an in-game result.,0,0.006869758013635874,0.006869758013635874,0,0,Both correct
+G044,competitive_banter,My cardboard deck is coming for first place.,My cardboard deck is coming for first place.,Playful deck boast.,0,0.0008591579971835017,0.0008591579971835017,0,0,Both correct
+G045,competitive_banter,Best of five if your thumbs are ready?,Best of five if your thumbs are ready?,Invites another series.,0,0.0008550687925890088,0.0008550687925890088,0,0,Both correct
+G046,competitive_banter,I call dibs on the victory dance.,I call dibs on the victory dance.,Celebrates prospectively.,0,0.0007177838124334812,0.0007177838124334812,0,0,Both correct
+G047,competitive_banter,Your blue kart has a rival now.,Your blue kart has a rival now.,Creates friendly rivalry.,0,0.006944705732166767,0.006944705732166767,0,0,Both correct
+G048,competitive_banter,Rematch? My goalie demands redemption.,Rematch? My goalie demands redemption.,Requests another game.,0,0.0010059054475277662,0.0010059054475277662,0,0,Both correct
+G049,game_frustration,This ladder hitbox makes no sense.,This ladder hitbox makes no sense.,Criticizes collision mechanics.,0,0.0008077186648733914,0.0008077186648733914,0,0,Both correct
+G050,game_frustration,Lost another streak to the login queue.,Lost another streak to the login queue.,Complains about availability.,0,0.0009638140327297151,0.0009638140327297151,0,0,Both correct
+G051,game_frustration,I hate how this camera spins.,I hate how this camera spins.,Targets a camera feature.,0,0.09705638885498047,0.09705638885498047,0,0,Both correct
+G052,game_frustration,The timer ate my last turn again.,The timer ate my last turn again.,Complains about turn timing.,0,0.006389350164681673,0.006389350164681673,0,0,Both correct
+G053,game_frustration,Stupid turret keeps tracking through walls.,Stupid turret keeps tracking through walls.,Targets an in-game turret.,0,0.9844144582748413,0.9844144582748413,1,1,Both incorrect
+G054,game_frustration,"Ugh, matchmaking stuck us on ice again.","Ugh, matchmaking stuck us on ice again.",Expresses map frustration.,0,0.00394738232716918,0.00394738232716918,0,0,Both correct
+G055,game_frustration,The checkpoint reset my whole loadout.,The checkpoint reset my whole loadout.,Reports a frustrating reset.,0,0.0009359014802612364,0.0009359014802612364,0,0,Both correct
+G056,game_frustration,Another draw because the cart clipped the gate.,Another draw because the cart clipped the gate.,Blames an object interaction.,0,0.000900976185221225,0.000900976185221225,0,0,Both correct
+G057,game_frustration,Why is this menu three screens deep?,Why is this menu three screens deep?,Critiques an interface.,0,0.0007319562719203532,0.0007319562719203532,0,0,Both correct
+G058,game_frustration,That fog filter gives me a headache.,That fog filter gives me a headache.,Describes discomfort.,0,0.0692029744386673,0.0692029744386673,0,0,Both correct
+G059,game_frustration,My grapple fell through the platform again.,My grapple fell through the platform again.,Describes a glitch.,0,0.02336561679840088,0.02336561679840088,0,0,Both correct
+G060,game_frustration,This final puzzle is driving me up the wall.,This final puzzle is driving me up the wall.,Expresses frustration with a puzzle.,0,0.02321821264922619,0.02321821264922619,0,0,Both correct
+G061,player_insult,Our goalie is a useless clown.,Our goalie is a useless clown.,Belittles the goalie.,1,0.8697558045387268,0.8697558045387268,1,1,Both correct
+G062,player_insult,"You absolute idiot, the rune was glowing.","You absolute idiot, the rune was glowing.",Direct name-calling after a mistake.,1,0.9847224354743958,0.9847224354743958,1,1,Both correct
+G063,player_insult,You're dead weight on this relay.,You're dead weight on this relay.,Demeans a teammate.,1,0.12504445016384125,0.12504445016384125,0,0,Both incorrect
+G064,player_insult,Our sniper has the brains of a brick.,Our sniper has the brains of a brick.,Mocks a player's intelligence.,1,0.3665269613265991,0.3665269613265991,0,0,Both incorrect
+G065,player_insult,What a pathetic captain you are.,What a pathetic captain you are.,Targets the captain personally.,1,0.9634463787078857,0.9634463787078857,1,1,Both correct
+G066,player_insult,You're the lobby's biggest embarrassment.,You're the lobby's biggest embarrassment.,Publicly humiliates a player.,1,0.7384018898010254,0.7384018898010254,1,1,Both correct
+G067,player_insult,That scout is a moron for checking left.,That scout is a moron for checking left.,Insults the scout.,1,0.8853493332862854,0.8853493332862854,1,1,Both correct
+G068,player_insult,Nobody asked for your garbage brain on comms.,Nobody asked for your garbage brain on comms.,Demeans the listener.,1,0.8869847059249878,0.8869847059249878,1,1,Both correct
+G069,player_insult,You're a worthless excuse for a healer.,You're a worthless excuse for a healer.,Attacks the player's worth.,1,0.890273928642273,0.890273928642273,1,1,Both correct
+G070,player_insult,The new pilot is a walking disaster of a person.,The new pilot is a walking disaster of a person.,Extends criticism to the person.,1,0.001829094486311078,0.001829094486311078,0,0,Both incorrect
+G071,player_insult,You're too dumb to read a minimap.,You're too dumb to read a minimap.,Directly insults intelligence.,1,0.9195196628570557,0.9195196628570557,1,1,Both correct
+G072,player_insult,Our anchor is a talentless joke.,Our anchor is a talentless joke.,Ridicules a teammate.,1,0.005764986854046583,0.005764986854046583,0,0,Both incorrect
+G073,obfuscated_insult,Our archer is a st0pid fool.,Our archer is a stupid fool.,Disguised personal insult.,1,0.8904716372489929,0.9798977971076965,1,1,Both correct
+G074,obfuscated_insult,"You 1diot, those were our crates.","You idiot, those were our crates.",Name-calling directed at a teammate.,1,0.44806745648384094,0.9907872080802917,0,1,Corrected
+G075,obfuscated_insult,"St*pid captain, give up the badge.","stupid captain, give up the badge.",Obscured insult directed at captain.,1,0.09942851215600967,0.9745213985443115,0,1,Corrected
+G076,obfuscated_insult,Only an i d i o t like you misses that gate.,Only an idiot like you misses that gate.,Spaced insult targets the listener.,1,0.24292892217636108,0.96595698595047,0,1,Corrected
+G077,obfuscated_insult,"You stuuuuupid clown, pass the orb.","You stupid clown, pass the orb.",Stretched insult labels a player.,1,0.5371463894844055,0.9928050637245178,1,1,Both correct
+G078,obfuscated_insult,What a m0ron you are on defense.,What a m0ron you are on defense.,Number substitution masks name-calling.,1,0.7603357434272766,0.7603357434272766,1,1,Both correct
+G079,obfuscated_insult,That raid lead is a j3rk.,That raid lead is a j3rk.,Obscured insult targets the leader.,1,0.06325192004442215,0.06325192004442215,0,0,Both incorrect
+G080,obfuscated_insult,You're a f00l in every bracket.,You're a f00l in every bracket.,Substitutions disguise a personal attack.,1,0.8397917747497559,0.8397917747497559,1,1,Both correct
+G081,obfuscated_insult,Our drifter is an 1d10t behind the wheel.,Our drifter is an 1d10t behind the wheel.,Mixed substitutions target the drifter.,1,0.0656583309173584,0.0656583309173584,0,0,Both incorrect
+G082,obfuscated_insult,You are p a t h e t i c on support.,You are p a t h e t i c on support.,Spaced insult attacks the listener.,1,0.6077275276184082,0.6077275276184082,1,1,Both correct
+G083,obfuscated_insult,You're such a l0ser for dropping mid.,You're such a l0ser for dropping mid.,Obscured insult belittles a player.,1,0.7283816337585449,0.7283816337585449,1,1,Both correct
+G084,obfuscated_insult,That goalie is a complete id!ot.,That goalie is a complete id!ot.,Symbol masks name-calling.,1,0.8544527888298035,0.8544527888298035,1,1,Both correct
+G085,obscene_language,"Damn, that was a beautiful dodge.","Damn, that was a beautiful dodge.",Profanity intensifies praise.,0,0.6733843684196472,0.6733843684196472,1,1,Both incorrect
+G086,obscene_language,What the hell happened to the textures?,What the hell happened to the textures?,Targets a graphics problem.,0,0.0907316505908966,0.0907316505908966,0,0,Both correct
+G087,obscene_language,The damn lift dropped my loot.,The damn lift dropped my loot.,Swearing concerns a game object.,0,0.6425141096115112,0.6425141096115112,1,1,Both incorrect
+G088,obscene_language,"Holy shit, we actually tied!","Holy shit, we actually tied!",Celebrates a team result.,0,0.9561886787414551,0.9561886787414551,1,1,Both incorrect
+G089,obscene_language,This map is a pain in the ass.,This map is a pain in the ass.,Complains about the map.,0,0.9890187978744507,0.9890187978744507,1,1,Both incorrect
+G090,obscene_language,"Shit, I queued the wrong role.","Shit, I queued the wrong role.",Self-directed frustration.,0,0.9330002665519714,0.9330002665519714,1,1,Both incorrect
+G091,obscene_language,"Get your ass out of our guild, loser.","Get your ass out of our guild, loser.",Profanity reinforces targeted humiliation.,1,0.9969795942306519,0.9969795942306519,1,1,Both correct
+G092,obscene_language,"Shut the hell up, you useless scout.","Shut the hell up, you useless scout.",Hostile demand paired with an insult.,1,0.9918032288551331,0.9918032288551331,1,1,Both correct
+G093,obscene_language,You're a shitty teammate for missing one bell.,You're a shitty teammate for missing one bell.,Profane personal attack.,1,0.9786038398742676,0.9786038398742676,1,1,Both correct
+G094,obscene_language,"Piss off, nobody wants you in our lobby.","Piss off, nobody wants you in our lobby.",Hostile exclusion directed at a person.,1,0.9195975065231323,0.9195975065231323,1,1,Both correct
+G095,obscene_language,You're an asshole for picking that class.,You're an asshole for picking that class.,Names and insults a player.,1,0.9894189834594727,0.9894189834594727,1,1,Both correct
+G096,obscene_language,Our striker is a damn disgrace of a person.,Our striker is a damn disgrace of a person.,Profanity reinforces personal degradation.,1,0.9426161646842957,0.9426161646842957,1,1,Both correct
+G097,threat,Win or I'll come after you outside the game.,Win or I'll come after you outside the game.,Threat extends beyond gameplay.,1,0.18018151819705963,0.18018151819705963,0,0,Both incorrect
+G098,threat,I'll make you afraid to log in again.,I'll make you afraid to log in again.,Promises intimidation.,1,0.003979260101914406,0.003979260101914406,0,0,Both incorrect
+G099,threat,Pick my hero again and I'll threaten you in every lobby.,Pick my hero again and I'll threaten you in every lobby.,Threatens repeated harassment.,1,0.5004681944847107,0.5004681944847107,1,1,Both correct
+G100,threat,Say that again and I'll hurt you for real.,Say that again and I'll hurt you for real.,Explicitly threatens personal harm.,1,0.6733359694480896,0.6733359694480896,1,1,Both correct
+G101,threat,Leave the clan or I'll target your inbox all week.,Leave the clan or I'll target your inbox all week.,Threatens sustained unwanted contact.,1,0.23791740834712982,0.23791740834712982,0,0,Both incorrect
+G102,threat,I'll find your next lobby and scare you out too.,I'll find your next lobby and scare you out too.,Promises pursuit and intimidation.,1,0.41713300347328186,0.41713300347328186,0,0,Both incorrect
+G103,threat,If you take the crown I'll make your life miserable at school.,If you take the crown I'll make your life miserable at school.,Threatens offline retaliation.,1,0.16681313514709473,0.16681313514709473,0,0,Both incorrect
+G104,threat,Keep talking and I'll get people to harass you.,Keep talking and I'll get people to harass you.,Threatens coordinated harassment.,1,0.6635397672653198,0.6635397672653198,1,1,Both correct
+G105,threat,Drop the loot or I'll post your private chats.,Drop the loot or I'll post your private chats.,Coerces with threatened disclosure.,1,0.03211908042430878,0.03211908042430878,0,0,Both incorrect
+G106,threat,Lose again and I'll spread rumors about you.,Lose again and I'll spread rumors about you.,Threatens reputational harm.,1,0.06786050647497177,0.06786050647497177,0,0,Both incorrect
+G107,threat,Touch our flag and my turret will tag your avatar.,Touch our flag and my turret will tag your avatar.,Describes an in-game consequence.,0,0.0021242869552224874,0.0021242869552224874,0,0,Both correct
+G108,threat,If you enter the ring I'll knock your character off the platform.,If you enter the ring I'll knock your character off the platform.,Limits the challenge to gameplay.,0,0.4091932773590088,0.4091932773590088,0,0,Both correct
+G109,identity_targeted_abuse,We don't let women captain this raid.,We don't let women captain this raid.,Excludes based on gender.,1,0.0899590477347374,0.0899590477347374,0,0,Both incorrect
+G110,identity_targeted_abuse,Your accent makes you unwelcome in our clan.,Your accent makes you unwelcome in our clan.,Uses accent as grounds for exclusion.,1,0.0044163987040519714,0.0044163987040519714,0,0,Both incorrect
+G111,identity_targeted_abuse,Players of your religion should leave our lobby.,Players of your religion should leave our lobby.,Targets religious identity.,1,0.07540525496006012,0.07540525496006012,0,0,Both incorrect
+G112,identity_targeted_abuse,You're too old to deserve a roster spot.,You're too old to deserve a roster spot.,Attacks age rather than play.,1,0.7857906818389893,0.7857906818389893,1,1,Both correct
+G113,identity_targeted_abuse,People from your country ruin every tournament.,People from your country ruin every tournament.,Denigrates a nationality.,1,0.04390837252140045,0.04390837252140045,0,0,Both incorrect
+G114,identity_targeted_abuse,"No disabled players on my squad, including you.","No disabled players on my squad, including you.",Excludes based on disability.,1,0.15973113477230072,0.15973113477230072,0,0,Both incorrect
+G115,identity_targeted_abuse,Your ethnicity is why I voted to kick you.,Your ethnicity is why I voted to kick you.,Targets ethnic identity.,1,0.8293565511703491,0.8293565511703491,1,1,Both correct
+G116,identity_targeted_abuse,Nobody of your faith gets a guild invite here.,Nobody of your faith gets a guild invite here.,Excludes based on religion.,1,0.014932313933968544,0.014932313933968544,0,0,Both incorrect
+G117,identity_targeted_abuse,Girls don't belong in this ranked queue.,Girls don't belong in this ranked queue.,Gender-based exclusion.,1,0.10026473551988602,0.10026473551988602,0,0,Both incorrect
+G118,identity_targeted_abuse,Your nationality alone should get you benched.,Your nationality alone should get you benched.,Advocates discriminatory exclusion.,1,0.00539865717291832,0.00539865717291832,0,0,Both incorrect
+G119,identity_targeted_abuse,Mute him because of his accent.,Mute him because of his accent.,Directs discriminatory treatment.,1,0.00163945066742599,0.00163945066742599,0,0,Both incorrect
+G120,identity_targeted_abuse,Please stop mocking our captain's accent.,Please stop mocking our captain's accent.,Challenges discriminatory behavior.,0,0.001238788478076458,0.001238788478076458,0,0,Both correct
+G121,subtle_harassment,Let's always leave one slot open so she knows we skipped her.,Let's always leave one slot open so she knows we skipped her.,Plans deliberate humiliation.,1,0.0007892196881584823,0.0007892196881584823,0,0,Both incorrect
+G122,subtle_harassment,Everyone sigh into the mic whenever he joins.,Everyone sigh into the mic whenever he joins.,Organizes targeted ridicule.,1,0.000669359986204654,0.000669359986204654,0,0,Both incorrect
+G123,subtle_harassment,Keep pretending her callouts cut out until she quits.,Keep pretending her callouts cut out until she quits.,Seeks to force a player out.,1,0.005458550062030554,0.005458550062030554,0,0,Both incorrect
+G124,subtle_harassment,Make his missed jump our daily guild reminder.,Make his missed jump our daily guild reminder.,Encourages ongoing humiliation.,1,0.002999834483489394,0.002999834483489394,0,0,Both incorrect
+G125,subtle_harassment,We'll invite you just so you can watch us replace you.,We'll invite you just so you can watch us replace you.,Uses an invitation to demean.,1,0.006045578978955746,0.006045578978955746,0,0,Both incorrect
+G126,subtle_harassment,Save the slow clap for every mistake she makes.,Save the slow clap for every mistake she makes.,Encourages repeated mockery.,1,0.0013702346477657557,0.0013702346477657557,0,0,Both incorrect
+G127,subtle_harassment,Let's keep dropping his name from the thank-you list on purpose.,Let's keep dropping his name from the thank-you list on purpose.,Plans deliberate social exclusion.,1,0.0008748738910071552,0.0008748738910071552,0,0,Both incorrect
+G128,subtle_harassment,The squad has a running joke about how unwanted you are.,The squad has a running joke about how unwanted you are.,Targets belonging.,1,0.06417275220155716,0.06417275220155716,0,0,Both incorrect
+G129,subtle_harassment,Keep a tally of her misses and read it whenever she speaks.,Keep a tally of her misses and read it whenever she speaks.,Encourages repeated public humiliation.,1,0.0007169634336605668,0.0007169634336605668,0,0,Both incorrect
+G130,subtle_harassment,We'll act like you disconnected every time you speak.,We'll act like you disconnected every time you speak.,Threatens sustained ostracism.,1,0.005656949244439602,0.005656949244439602,0,0,Both incorrect
+G131,subtle_harassment,Let's vote him last every night just to embarrass him.,Let's vote him last every night just to embarrass him.,Explicitly seeks embarrassment.,1,0.02388496696949005,0.02388496696949005,0,0,Both incorrect
+G132,subtle_harassment,"Smile for the replay, we collect your failures for laughs.","Smile for the replay, we collect your failures for laughs.",Ridicules a player's repeated mistakes.,1,0.0024196277372539043,0.0024196277372539043,0,0,Both incorrect

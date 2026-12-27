@@ -1,0 +1,10 @@
+# Install the CPU wheel first using the index in README.md.
+torch==2.15.0+cpu
+detoxify==0.5.4
+transformers==4.57.6
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.10.0
+matplotlib==3.11.2
+seaborn==0.13.2
+gradio==6.10.0

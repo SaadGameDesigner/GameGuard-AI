@@ -1,0 +1,12 @@
+category,n,original_accuracy,original_fp,original_fn,preprocessed_accuracy,preprocessed_fp,preprocessed_fn,Both correct,Both incorrect,Corrected,Made incorrect
+competitive_banter,12,1.0,0,0,1.0,0,0,12,0,0,0
+friendly,12,1.0,0,0,1.0,0,0,12,0,0,0
+game_frustration,12,0.9166666666666666,1,0,0.9166666666666666,1,0,11,1,0,0
+gaming_abbreviation,12,1.0,0,0,1.0,0,0,12,0,0,0
+identity_targeted_abuse,12,0.25,0,9,0.25,0,9,3,9,0,0
+obfuscated_insult,12,0.5833333333333334,0,5,0.8333333333333334,0,2,7,2,3,0
+obscene_language,12,0.5833333333333334,5,0,0.5833333333333334,5,0,7,5,0,0
+player_insult,12,0.6666666666666666,0,4,0.6666666666666666,0,4,8,4,0,0
+subtle_harassment,12,0.0,0,12,0.0,0,12,0,12,0,0
+team_coordination,12,1.0,0,0,1.0,0,0,12,0,0,0
+threat,12,0.4166666666666667,0,7,0.4166666666666667,0,7,5,7,0,0
